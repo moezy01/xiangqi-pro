@@ -6,8 +6,8 @@ const root = process.cwd();
 const out = join(root, 'public', 'engine');
 const base = 'https://github.com/Maicarons/pikafish-js/releases/latest/download';
 const netUrl = 'https://github.com/official-pikafish/Networks/releases/download/master-net/pikafish.nnue';
-const netSha = '810ef8ecb0d0697755deac0a1d956296d762132f63b74fc4f8658f2ec5203f5b';
-const netSize = 50309463;
+const netSha = '071aefc0730e124876a97609a4a75624d62fa5d3155858c9646a1a8272e9e458';
+const netSize = 50308806;
 const builds = ['threads-simd', 'single-simd', 'single-nosimd'];
 
 await mkdir(out, { recursive: true });
